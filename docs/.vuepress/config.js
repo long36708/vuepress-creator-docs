@@ -2,7 +2,9 @@ module.exports = {
   theme:"",
   title: "VuePress-Creator",
   description: "A lightweight creator for VuePress project.",
-  base: "/",
+  base: "/vuepress-creator-docs/",
+  dest: './build', // 设置输出目录
+  port: 1234, //端口
   head: [
     ["link",{ rel: "icon",href: "/assets/logo.png" }]
   ],

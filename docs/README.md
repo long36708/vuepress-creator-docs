@@ -1,6 +1,6 @@
 ---
 home: true
-heroImage: /assets/logo.png
+heroImage: ./assets/logo.png
 actionText: Get Started →
 actionLink: /category/
 features:
