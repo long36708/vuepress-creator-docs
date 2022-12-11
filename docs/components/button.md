@@ -9,7 +9,7 @@
 <el-button>按钮</el-button>
 :::
 使用type属性来定义 Button 的样式。
-::: slot highlight
+::: slot sourceCode
 ```html
 <div>
     <poly-button>默认按钮</poly-button>

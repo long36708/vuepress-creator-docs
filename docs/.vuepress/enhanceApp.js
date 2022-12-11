@@ -3,7 +3,7 @@ import Element from 'element-ui'; // 引入elementUi，因为要用到elementui�
 import 'element-ui/lib/theme-chalk/index.css'
 
 import hljs from 'highlight.js' //引入高亮js
-import 'highlight.js/styles/dark.css' //引入高亮js样式文件
+import 'highlight.js/styles/color-brewer.css' //引入高亮js样式文件
 
 //正常情况引入poly-ui要根据目录../../一层一层去引入的，
 //这里为了方便在poly-ui文件夹根目录下npm link一下，把poly-ui添加到本地全局，
